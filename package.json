@@ -1,0 +1,1 @@
+{"name":"ofek-tests","version":"1.0.0","private":true,"devDependencies":{"@playwright/test":"1.56.1","@types/node":"22.20.8","typescript":"5.9.3"},"scripts":{"test":"playwright test","check":"tsc --noEmit","report":"playwright show-report"}}
